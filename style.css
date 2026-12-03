@@ -1,0 +1,27 @@
+.writing{
+padding: 20px 50px;
+background: linear-gradient(
+    pink,
+    yellow
+);
+}
+.container{
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+.wr-title{
+    width: 400px;
+    font-size: 40px;
+    background-color: antiquewhite;
+padding: 5px;
+border-radius: 20px;
+}
+.wr-text{
+    font-size: 25px;
+    line-height: normal;
+}
+.wr-hello{
+    font-size: 20px;
+    color: brown;
+}
